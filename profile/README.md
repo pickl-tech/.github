@@ -10,8 +10,7 @@
 **Bite-sized practice for Philippine exams.** No more making your own notes and flashcards. Just open it and practice.
 
 - 🎓 **College entrance tests**: UPCAT, PLMAT, and more
-- 📜 **PRC board exams**: Engineering, CPA, LET, Architecture, Psychometrician, Med Tech, and more
-- 🏛️ **Civil Service exam**
+- 📜 **PRC board & Government exams**: Engineering, Civil Service, CPA, LET, Architecture, Med Tech, and more
 - 🧠 **Spaced repetition**: questions come back right before you'd forget them
 - 🔥 Streaks and topic filters to keep you consistent
 - Free to start
